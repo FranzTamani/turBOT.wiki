@@ -13,6 +13,4 @@ Welcome to the turBOT wiki!
 
 4. Installation Guide
 
-5. How-to
-
-6. FAQ
+5. FAQ
