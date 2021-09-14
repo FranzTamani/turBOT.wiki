@@ -1,14 +1,18 @@
 Welcome to the turBOT wiki!
-In this wiki you will find the following sections:
 
-Project description
+![TURBOT themself](https://i.imgur.com/hEcmL9U.png)
 
-Solution overview
+1. In this wiki you will find the following sections:
 
-Module details
+2. Solution overview
 
-Installation Guide
+3. Modules
+*  Disassembly
+*  Insertion
+*  Reassembly
 
-How-to
+4. Installation Guide
 
-FAQ
+5. How-to
+
+6. FAQ
