@@ -1,5 +1,3 @@
-# Modules
-
 The solution contains three distinct modules; Disassembly, Insertion, and Reassembly
 
 ## Disassembly 
