@@ -14,4 +14,5 @@ The primary goal of BOT is to add a payload to obfuscate a Linux x86 binary, the
 
 ## Process flow diagram 
 
+![image](https://user-images.githubusercontent.com/83341237/134801474-112989da-1328-4db8-96cf-ed7a4752a1f7.png)
 
