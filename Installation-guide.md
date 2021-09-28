@@ -40,5 +40,33 @@ Should be installed through your package manager of choice.
 # yum install gcc-c++
 ```
 
+## git
+Should be installed through your package manager of choice.
+
+### Debian/Ubuntu
+```
+# apt install git
+```
+
+### Archlinux
+```
+# pacman -S git
+```
+
+### CentOS
+```
+# yum install git
+```
+
 # Preparing the binary
+Using `git`, first clone the repository:
+
+```
+# ssh
+git clone git@github.com:FranzTamani/turBOT.git
+
+# https
+git clone https://github.com/FranzTamani/turBOT.git
+```
+
 turBOT is primarily a Python script, located in the `/CLI` directory, and can be run simply through the `python` binary on your system. As an additional step you can run the provided `install.sh` script to install the script as a binary in `/usr/bin` by default. This will allow you to simply run the `turBOT` binary from any location on your system.
