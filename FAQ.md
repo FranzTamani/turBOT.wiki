@@ -11,5 +11,5 @@ Submit a pull request!
 Submit an issue, and ensure that the following are included:
 > 1. Recreation steps are clearly identified
 > 2. System details like OS (+version), cpu and system architecture (ARM or X86) and 64 or 32 bit
-> 3. Screenshots of any relevant errors 
+> 3. Screenshots (pastebin dumps preferred) of any relevant errors 
  
