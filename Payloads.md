@@ -1,2 +1,2 @@
-## Payload summaries 
-And how you may write your own
+# Included Examplar Payloads
+And how you could write your own
