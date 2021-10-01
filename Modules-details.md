@@ -5,7 +5,7 @@ The solution contains three distinct modules; Disassembly, Insertion, and Reasse
 The Disassembly module takes a given x86 ELF binary, and uses the Ddisasm library to disassemble down to GAS (Gnu Assembler Syntax), part of the GNU toolchain. You can read more here: [https://en.wikipedia.org/wiki/GNU_Assembler](https://en.wikipedia.org/wiki/GNU_Assembler)
 
 Example usage:
->command
+>turbot -D ./binary.o ./disassembled.s
 
 ***
 
@@ -13,7 +13,7 @@ Example usage:
 The insertion stage currently supports two modes, `lazy` and `no call`. Lazy insertion will push code right to the top of the executable, and as such the payload will be executed as soon as the program is started.  No call insertion will insert the payload after a function call, which renders it useless as it will never be executed. 
 
 Example usage:
->command
+>turbot -O -p ./payload.s -m lazy ./assembly.s ./modified-assembly.s
 
 ***
 
@@ -21,4 +21,4 @@ Example usage:
 Reassembly calls GCC and recompiles the modified binary back to a usable executable. 
 
 Example usage: 
->command
+>turbot -R ./assembly.s ./output-binary.o
