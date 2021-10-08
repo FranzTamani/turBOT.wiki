@@ -11,5 +11,5 @@ Submit an issue, and ensure that the following are included:
 > 3. Screenshots (pastebin dumps preferred) of any relevant errors 
  
 3. **How do I fix the "^M: bad interpreter: No such file or directory" error**  
-This is an issue with Windows line endings. Set line endings to LF or run the following git command:
+This is an issue with Windows line endings. Set line endings to LF or run the following git command:  
 `git config --global core.autocrlf false`
