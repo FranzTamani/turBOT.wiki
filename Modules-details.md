@@ -10,7 +10,7 @@ Example usage:
 ***
 
 ## Insertion
-The insertion stage currently supports two modes, `lazy` and `no call`. Lazy insertion will push code right to the top of the executable, and as such the payload will be executed as soon as the program is started.  No call insertion will insert the payload after a function call, which renders it useless as it will never be executed. 
+The insertion stage currently supports two modes, `lazy` and `no call`. Lazy insertion will push code right to the top of the executable, and as such the payload will be executed as soon as the program is started.  No call insertion will insert the payload after a function call, which renders it functionally useless as it will never be executed, but this can be helpful in modifying the SHA256 hash of the output . 
 
 Example usage:
 >turbot -O -p ./payload.s -m lazy ./assembly.s ./modified-assembly.s
