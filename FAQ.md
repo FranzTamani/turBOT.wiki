@@ -1,7 +1,3 @@
-Add to this section as things pop up 
-
-
-
 1. **How do I contribute to this project?**  
 Submit a pull request!  
 2. **How do I report a bug?**  
