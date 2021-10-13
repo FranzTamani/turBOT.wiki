@@ -1,7 +1,7 @@
 # Included exampler payload
 ## 1.  Payload #1 [HelloWorldInject.s](https://github.com/FranzTamani/turBOT/blob/main/CLI/payloads/HelloWorldInject.s)
 
-`HelloWorldInject.s` is a simple payload that enables the program to display custom messages on the terminal. The program prints the string "Hello World" in lazy mode on the terminal. 
+`HelloWorldInject.s` is a simple payload that enables the program to display custom messages on the terminal. this payload prints the string "Hello World" in lazy mode on the terminal. 
 
 This payload can be used to add custom messages that will be displayed to the user on the terminal. 
 
