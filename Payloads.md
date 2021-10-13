@@ -11,5 +11,3 @@ Any ascii string can be This payload can be used to add custom messages which wi
 
 This payload can be extended by adding a ascii string with multiple lines or define a new string or erase the data on the log file. In any case the writing has to be done from `syscall 1` 
 
-# How you could write your own payload
-
