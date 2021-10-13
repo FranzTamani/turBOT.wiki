@@ -7,9 +7,9 @@ Any ascii string can be This payload can be used to add custom messages which wi
 
 ## 2.  Payload #2: [logTamperInject.s](https://github.com/FranzTamani/turBOT/blob/main/CLI/payloads/logTamperInject.s)
 
-`logTamperInject.s` is quite an extensive payload. The payload essentially creates a log file in `/var/log` and stores the string entered in the payload on to the log file, in this case "Hello World". If the log file already exists, it just appends the string to the existing file. 
+`logTamperInject.s` is quite an extensive payload. The payload essentially creates a log file in `/var/log` and opens the file to stores the string entered in the payload on to the log file, in this case "Hello World" and closes the file. If the log file already exists, it just appends the string to the existing file. 
 
-This can be extended by adding a ascii string with multiple lines, define a new string or erase the data on the log file. 
+This payload can be extended by adding a ascii string with multiple lines or define a new string or erase the data on the log file. In any case the writing has to be done from `syscall 1` 
 
 # How you could write your own payload
 
