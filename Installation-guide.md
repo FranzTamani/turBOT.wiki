@@ -70,3 +70,9 @@ git clone https://github.com/FranzTamani/turBOT.git
 ```
 
 turBOT is primarily a Python script, located in the `/CLI` directory, and can be run simply through the `python` binary on your system. As an additional step you can run the provided `install.sh` script to install the script as a binary in `/usr/bin` by default. This will allow you to simply run the `turBOT` binary from any location on your system.
+
+# Alternative Installations
+## Docker Container
+To use a pre configured Docker container with BOT and pre-requisite applications and tools installed, follow the [README](https://github.com/FranzTamani/turBOT/tree/main/Dockerfiles) inside turBOT/Dockerfiles
+## AWS EC2 Instance
+To use a pre configured AWS EC2 instance with BOT and pre-requisite application and tools installed, follow the [README](https://github.com/FranzTamani/turBOT/tree/main/testing-infra) inside turBOT/testing-infra
