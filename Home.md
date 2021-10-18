@@ -2,8 +2,6 @@ Welcome to the turBOT wiki!
 
 ![TURBOT themself](https://i.imgur.com/hEcmL9U.png)
 
-Summary of solution
-
 ## Description  
 Binary Obfuscation Tool or BOT is a CLI toolchain that allows users to add non-functional noise/payload to a Linux x86 ELF binary without breaking its functionality. The target audiences for this tool are cyber security researchers and developers.
 
