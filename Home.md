@@ -14,7 +14,7 @@ The primary goal of BOT is to add a payload to obfuscate a Linux x86 binary, the
 
 ## Potential use cases
 1. A researcher may want to study the behaviour of a rootkit, but is unable to monitor the behaviour of the application with as much detail as they would like. This toolchain would give the researcher the ability to disassemble the binary, add some custom logging based off the example file `logTamperInject.s` in `/payloads` and then reassemble. This could then be run on a sandboxed pc and the new logs may be analysed to provide additional insight into the behaviour of the malware sample.
-2. A researcher may want a way to modify malware samples en masse with a variety of different payloads in order to create a set of example binaries with different characteristics that can be used as training data for a security AI. With some simple bash scripting and this solution, this would now be possible. For a writeup on more advanced interactions with the system, refer to the Advanced Obfuscation page [Here](https://github.com/FranzTamani/turBOT/wiki/Advanced-Obfuscation)
+2. A researcher may want a way to modify malware samples en masse with a variety of different payloads in order to create a set of example binaries with different characteristics that can be used as training data for a security AI. With some simple bash scripting and this solution, this would now be possible. For a writeup on more advanced interactions with the system, refer to the advanced obfuscation page [Here](https://github.com/FranzTamani/turBOT/wiki/Advanced-Obfuscation)
 
 
 ## Process flow diagram 
