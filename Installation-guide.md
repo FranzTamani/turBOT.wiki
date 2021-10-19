@@ -9,17 +9,17 @@ Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
 ```sh
-# apt install python3
+apt install python3
 ```
 
 ### Archlinux
 ```sh
-# pacman -S python3
+pacman -S python3
 ```
 
 ### CentOS
 ```sh
-# yum install python3
+yum install python3
 ```
 
 ## g++
@@ -27,17 +27,17 @@ Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
 ```sh
-# apt install g++
+apt install g++
 ```
 
 ### Archlinux
 ```sh
-# pacman -S g++
+pacman -S g++
 ```
 
 ### CentOS
 ```sh
-# yum install gcc-c++
+yum install gcc-c++
 ```
 
 ## git
@@ -45,17 +45,17 @@ Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
 ```sh
-# apt install git
+apt install git
 ```
 
 ### Archlinux
 ```sh
-# pacman -S git
+pacman -S git
 ```
 
 ### CentOS
 ```sh
-# yum install git
+yum install git
 ```
 
 # Preparing the binary
