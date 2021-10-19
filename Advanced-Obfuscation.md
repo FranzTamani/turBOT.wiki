@@ -3,7 +3,7 @@ You can write your own payload. However, there are a few rules to follow when wr
 Each payload should be designed with a main method to call. This can be treated as the entry point to the program. 
 
 The formatting of the payload is demonstrated with the help of [HelloWorldinject.s](https://github.com/FranzTamani/turBOT/blob/main/CLI/payloads/HelloWorldInject.s) payload.
-```
+```asm
 hello:      
     .asciz "Hello World\n"
     helloLen = .- hello
