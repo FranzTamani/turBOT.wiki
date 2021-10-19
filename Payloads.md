@@ -1,4 +1,4 @@
-# Included exampler payload
+# Included exampler payloads
 ## [HelloWorldInject.s](https://github.com/FranzTamani/turBOT/blob/main/CLI/payloads/HelloWorldInject.s)
 
 `HelloWorldInject.s` is a simple payload that enables the program to display custom messages on the terminal. This payload prints the string "Hello World" in lazy mode on the terminal. 
