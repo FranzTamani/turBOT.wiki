@@ -8,17 +8,17 @@ Can be found [here](https://github.com/GrammaTech/ddisasm), with instructions fo
 Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
-```
+```sh
 # apt install python3
 ```
 
 ### Archlinux
-```
+```sh
 # pacman -S python3
 ```
 
 ### CentOS
-```
+```sh
 # yum install python3
 ```
 
@@ -26,17 +26,17 @@ Should be installed through your package manager of choice.
 Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
-```
+```sh
 # apt install g++
 ```
 
 ### Archlinux
-```
+```sh
 # pacman -S g++
 ```
 
 ### CentOS
-```
+```sh
 # yum install gcc-c++
 ```
 
@@ -44,24 +44,24 @@ Should be installed through your package manager of choice.
 Should be installed through your package manager of choice.
 
 ### Debian/Ubuntu
-```
+```sh
 # apt install git
 ```
 
 ### Archlinux
-```
+```sh
 # pacman -S git
 ```
 
 ### CentOS
-```
+```sh
 # yum install git
 ```
 
 # Preparing the binary
 Using `git`, first clone the repository:
 
-```
+```sh
 # ssh
 git clone git@github.com:FranzTamani/turBOT.git
 
