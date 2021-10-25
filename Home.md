@@ -12,7 +12,7 @@ The primary goal of BOT is to add a payload to obfuscate a Linux x86 binary, the
 3. The reassembly module, uses GNU assembler to reassemble the obfuscated disassembly. Once reassembly is completed, the signature of the ELF binary is changed and ensuring the functionality is unaltered.  
 
 ## Potential use case
-A researcher may want to study the behaviour of a rootkit, but is unable to monitor the behaviour of the application with as much detail as they would like. This toolchain would give the researcher the ability to disassemble the binary, add some custom logging based off the example file `logTamperInject.s` in `/payloads` and then reassemble. This could then be run on a sandboxed pc and the new logs may be analysed to provide additional insight into the behaviour of the malware sample.
+A researcher may want to study the behaviour of a rootkit, but is unable to monitor the behaviour of the application with as much detail as they would like. This toolchain would give the researcher the ability to disassemble the binary, add some custom logging based off the example file `logTamperInject.s` in `/payloads` and then reassemble. This could then be run on a sandboxed pc and the new logs may be analysed to provide additional insight into the behaviour of the malware sample. For more information on how this may be achieved, see [here](https://github.com/FranzTamani/turBOT/wiki/Advanced-Obfuscation)
 
 # Advanced use
 We expect that our users will be using this toolchain for their own purposes, and will want to know how to write their own custom payloads. For a writeup on more advanced interactions with the system, please refer to the advanced obfuscation page [here](https://github.com/FranzTamani/turBOT/wiki/Advanced-Obfuscation).
